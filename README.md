@@ -1,143 +1,92 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Rohan Rooswelt. Full stack, AI and blockchain developer.">
+</picture>
 
-# ⚡ ROHAN ROOSWELT ⚡
+I build working products across web, AI and smart contracts. Lately that means DeFi safety tools, agents with hard limits on what they can do, and privacy systems you can verify yourself.
 
-**Full Stack Developer • Cloud Computing • Artificial Intelligence • Deep Learning • Blockchain**
+## Selected work
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Full Stack](https://img.shields.io/badge/-Full%20Stack%20Developer-1a1a2e?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AI Engineer](https://img.shields.io/badge/-AI%20Engineer-1a1a2e?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Blockchain](https://img.shields.io/badge/-Blockchain%20Developer-1a1a2e?style=for-the-badge&logo=ethereum&logoColor=8A92B2)
+### [Postern](https://github.com/ROHANROOSWELT/Postern)
 
-</div>
+Safer withdrawals from Stellar lending pools. You sign one exit with a minimum payout, and anyone can submit it for you.
 
-<br>
+`Rust` `Soroban` `TypeScript`
 
-## 👋 About Me
+[Live demo](https://postern-phi.vercel.app) · [Video](https://www.youtube.com/watch?v=uRVe23ncV2M)
 
-```yaml
-Name: Rohan Rooswelt
+</td>
+<td width="50%" valign="top">
 
-Role:
-  - Full Stack Developer
-  - AI Engineer
-  - Blockchain Developer
+### [OBLIVIA](https://github.com/ROHANROOSWELT/OBLIVIA)
 
-Currently Building:
-  - AI Applications
-  - Cloud Native Systems
-  - Blockchain Solutions
+Verifiable data erasure for minors. Deletion requests leave on-chain evidence without putting personal data on-chain.
 
-Interests:
-  - Artificial Intelligence
-  - Deep Learning
-  - Computer Vision
-  - Distributed Systems
-  - Open Source
-```
+`Solidity` `JavaScript` `Base Sepolia`
 
-<br>
+[Live demo](https://oblivia-protocol.vercel.app)
 
-## ⚡ Skill Tree
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+### [Bulwark](https://github.com/ROHANROOSWELT/Bulwark)
 
-### 🌐 Full Stack Development
+An agent that repays debt on Aave V3 positions before they are liquidated, within limits the owner has approved.
 
-<div>
+`TypeScript` `Aave V3` `KeeperHub`
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
+[Live demo](https://bulwark-keeperhub.vercel.app) · [Video](https://youtu.be/qhUvINUcefg)
 
-</div>
+</td>
+<td width="50%" valign="top">
 
-### ☁️ Cloud Computing
+### [Wardens Protocol](https://github.com/ROHANROOSWELT/Wardens-Protocol)
 
-<div>
+A network of agents that keeps checking real-world loan collateral after onboarding, and challenges dishonest reports.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-003366?style=flat-square&logo=cisco&logoColor=white)
+`Rust` `Odra` `Casper` `TypeScript`
 
-</div>
+[Live demo](https://wardens-protocol.vercel.app) · [Video](https://youtu.be/BSXk7wKs37o)
 
-### 🤖 Artificial Intelligence
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div>
+### [SentinelMesh](https://github.com/ROHANROOSWELT/Sentinel-Mesh)
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0055FF?style=flat-square&logo=scikitlearn&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6A0DAD?style=flat-square&logo=probot&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-FF6F61?style=flat-square&logo=robotframework&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C2D91?style=flat-square&logo=opencv&logoColor=white)
+Five security agents that catch prompt injection by watching what an AI system does, not only what it is told.
 
-</div>
+`Python` `React` `LLM security`
 
-### 🧠 Deep Learning
+</td>
+<td width="50%" valign="top">
 
-<div>
+### [Invoice2GST](https://github.com/ROHANROOSWELT/Invoice2GST)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![CNNs](https://img.shields.io/badge/CNNs-4B0082?style=flat-square&logo=tensorflow&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+A Windows app that turns invoice scans and PDFs into GSTR-1 JSON for Indian tax filing, with a review step.
 
-</div>
+`Electron` `React` `Gemini`
 
-### ⛓️ Blockchain
+</td>
+</tr>
+</table>
 
-<div>
+**Also worth a look:** [computer vision projects](https://github.com/ROHANROOSWELT/Computer-Vision-Projects) with YOLOv8 and MediaPipe, a [power demand predictor](https://github.com/ROHANROOSWELT/Smart-Grid-Demand-Predictor) in PyTorch, [belief-based lending](https://github.com/ROHANROOSWELT/Belief-based-lending-Web3) on Sui, and a [Windows XP desktop](https://github.com/ROHANROOSWELT/Linux-customization) for Kali Linux.
 
-![Smart Contracts](https://img.shields.io/badge/Smart%20Contracts-363636?style=flat-square&logo=solidity&logoColor=white)
-![Web3](https://img.shields.io/badge/Web3-F16822?style=flat-square&logo=web3dotjs&logoColor=white)
-![Casper](https://img.shields.io/badge/Casper-FF473E?style=flat-square&logo=casper-network&logoColor=white)
-![Wallet Integration](https://img.shields.io/badge/Wallet%20Integration-8A2BE2?style=flat-square&logo=metamask&logoColor=white)
-![Token Standards](https://img.shields.io/badge/Token%20Standards-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+## Stack
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="498" alt="Rust, Solidity, TypeScript, JavaScript, Python, React, Node.js, Django, PyTorch, TensorFlow, OpenCV, MongoDB, MySQL, Docker, AWS, Azure, GitHub Actions, Linux">
+</picture>
 
-<br>
+## Contact
 
-## 💻 Tech Stack
-
-<div align="center">
-
-![React](https://img.shields.io/badge/-React-black?style=for-the-badge&logo=react)
-![Django](https://img.shields.io/badge/-Django-black?style=for-the-badge&logo=django)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logo=typescript)
-![AWS](https://img.shields.io/badge/-AWS-black?style=for-the-badge&logo=amazonaws)
-![Docker](https://img.shields.io/badge/-Docker-black?style=for-the-badge&logo=docker)
-![PyTorch](https://img.shields.io/badge/-PyTorch-black?style=for-the-badge&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-black?style=for-the-badge&logo=tensorflow)
-![Solidity](https://img.shields.io/badge/-Solidity-black?style=for-the-badge&logo=solidity)
-
-</div>
-
-<br>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<!-- Add your profile links below -->
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
-
-</div>
-
-<br>
+[X / Twitter](https://x.com/beaniexws6) · [All repositories](https://github.com/ROHANROOSWELT?tab=repositories)
